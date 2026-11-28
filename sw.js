@@ -1,5 +1,5 @@
-const V = 'orkan-2.3.3';
-const PRE = ["./","./Cairo-gF84A2Tc.ttf","./exceljs.min-DAr4Xp3s.js","./icon-192.png","./icon-512.png","./icon-maskable.png","./index-Cc__N4rz.css","./index-K1mK_qur.js","./index.html","./local-g5b_tJmp.js","./manifest.webmanifest","./sql-wasm-browser-Bu87Kycj.wasm"];
+const V = 'orkan-2.3.4';
+const PRE = ["./","./Cairo-CqyCsvUi.woff2","./exceljs.min-Cy5B61yC.js","./icon-192.png","./icon-512.png","./icon-maskable.png","./index-BvIiZCag.js","./index-C7oj-Oto.css","./index.html","./local-BLk3nOY9.js","./manifest.webmanifest","./pages2-OTyURCwr.js","./pages3-CR79rc8l.js","./sql-wasm-browser-Bu87Kycj.wasm"];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(PRE))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
